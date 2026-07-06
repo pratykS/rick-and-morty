@@ -15,7 +15,7 @@
 		"react-dom": "^16.7.0"
 	},
 	"devDependencies": {
-		"@babel/core": "7.1.6",
+		"@babel/core": "7.29.6",
 		"@babel/preset-react": "^7.0.0",
 		"babel-loader": "^8.0.4",
 		"css-loader": "^0.28.11",
